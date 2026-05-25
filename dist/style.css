@@ -1,0 +1,28 @@
+/* ============================================================
+   ESTILOS PARA REDACTOR DE DATOS SENSIBLES PII 🛡️ (SERA v4)
+   ============================================================ */
+
+.badge-pii-masked {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(239, 68, 68, 0.06);
+  border: 1px solid rgba(239, 68, 68, 0.22);
+  color: #fca5a5;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-family: 'Outfit', 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 0.76rem;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.25s ease;
+  box-shadow: 0 0 6px rgba(239, 68, 68, 0.03);
+}
+
+.badge-pii-masked:hover {
+  background: rgba(239, 68, 68, 0.12);
+  border-color: #ef4444;
+  color: #f8fafc;
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.15);
+}

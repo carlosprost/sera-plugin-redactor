@@ -1,0 +1,10 @@
+{
+  "id": "sera-plugin-redactor",
+  "name": "Redactor de Datos PII 🛡️",
+  "version": "1.0.0",
+  "description": "Oculta interactivamente columnas de datos personales (DNI, Teléfono, Correo, Dirección) para prevenir filtraciones de pantalla accidentales.",
+  "author": "WolfTeI",
+  "icon": "visibility_off",
+  "entry": "dist/index.js",
+  "style": "dist/style.css"
+}
