@@ -50,6 +50,7 @@
         <span 
           class="badge-pii-masked" 
           data-masked="true"
+          data-value="${cleanValue}"
           onclick="window.SeraAPI_redactor_toggle(this, '${cleanValue}')"
           title="Dato sensible. Click para revelar."
         >
