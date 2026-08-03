@@ -78,8 +78,6 @@
     }
   });
 
-  // Notificación de carga
-  api.env.showNotification('🧩 Redactor de Datos PII 🛡️ cargado correctamente', 'info');
   console.log('[Redactor PII] Plugin inicializado correctamente ✅');
 
 })();
